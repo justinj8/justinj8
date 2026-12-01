@@ -6,7 +6,8 @@
 
   ## Let's Connect!
 [![LinkedIn: Justin John](https://img.shields.io/badge/LinkedIn-Justin%20John-0072b1?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/justin-john8/ "Connect on LinkedIn")
-[![Portfolio: Justin John](https://img.shields.io/badge/Portfolio-Justin%20John-1F4056?style=flat&logo=porfolio&logoColor=white)](https://justin-john-portfolio.vercel.app/ "View my Portfolio")
+[![Portfolio: Justin John](https://img.shields.io/badge/Portfolio-Justin%20John-1F4056?style=flat&logo=porfolio&logoColor=white)](https://https://justinjohn.io/ "View my Portfolio")
+[![J&J AI Studio](https://img.shields.io/badge/J%26J%20AI%20Studio-jnjaistudio.io-6F42C1?style=flat&logo=linkedin&logoColor=white)](https://jnjaistudio.io/ "Visit J&J AI Studio")
 
 ## 💻 Tech Stack
 
