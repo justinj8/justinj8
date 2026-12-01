@@ -15,7 +15,7 @@
 <table align="center">
   <tr>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=py" alt="Python" width="65" height="65" />
       <br>Python
     </td>
     <td align="center" width="96">
@@ -35,49 +35,53 @@
 <table align="center">
   <tr>
     <td align="center" width="96">
-        <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" width="80" height="48" alt="Snowflake" />
+      <img src="https://cdn.simpleicons.org/snowflake/29B5E8" width="40" height="40" alt="Snowflake" />
       <br>Snowflake
     </td>
     <td align="center" width="96">
-        <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" width="80" height="48" alt="Databricks" />
+      <img src="https://cdn.simpleicons.org/databricks/FF3621" width="40" height="40" alt="Databricks" />
       <br>Databricks
     </td>
     <td align="center" width="96">
-        <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" width="80" height="48" alt="Tableau" />
+      <img src="https://www.salesforce.com/news/wp-content/uploads/sites/3/2023/09/Tableau-From-Salesforce-Logo-COLOR-1.png" width="80" alt="Tableau" />
       <br>Tableau
     </td>
     <td align="center" width="96">
-        <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" width="80" height="48" alt="dbt" />
+      <img src="https://raw.githubusercontent.com/dbt-labs/dbt-styleguide/master/_includes/icons/dbt-logo-full.svg" width="80" alt="dbt" />
       <br>dbt
     </td>
     <td align="center" width="96">
-        <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white" width="80" height="48" alt="Spark" />
+      <img src="https://cdn.simpleicons.org/apachespark/E25A1C" width="40" height="40" alt="Apache Spark" />
       <br>Apache Spark
+    </td>
+    <td align="center" width="96">
+      <img src="https://supabase.com/brand-assets/supabase-icon-green-transparent.svg" width="40" height="40" alt="Supabase" />
+      <br>Supabase
     </td>
   </tr>
   <tr>
     <td align="center" width="96">
-        <img src="https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=looker&logoColor=white" width="80" height="48" alt="Looker" />
+      <img src="https://cdn.simpleicons.org/looker/4285F4" width="40" height="40" alt="Looker" />
       <br>Looker
     </td>
     <td align="center" width="96">
-        <img src="https://img.shields.io/badge/MS%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" width="80" height="48" alt="MS SQL Server" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Microsoft_SQL_Server_2025_icon.svg" width="40" height="40" alt="MS SQL Server" />
       <br>MS SQL Server
     </td>
     <td align="center" width="96">
-        <img src="https://img.shields.io/badge/Coalesce-00D4AA?style=for-the-badge&logoColor=white" width="80" height="48" alt="Coalesce" />
+      <img src="https://www.google.com/s2/favicons?domain=coalesce.io&sz=128" width="40" height="40" alt="Coalesce" />
       <br>Coalesce
     </td>
     <td align="center" width="96">
-        <img src="https://img.shields.io/badge/Sigma-5E4FF3?style=for-the-badge&logoColor=white" width="80" height="48" alt="Sigma Computing" />
-      <br>Sigma 
+      <img src="https://www.google.com/s2/favicons?domain=sigmacomputing.com&sz=128" width="40" height="40" alt="Sigma Computing" />
+      <br>Sigma
     </td>
     <td align="center" width="96">
-        <img src="https://img.shields.io/badge/Fivetran-0073FF?style=for-the-badge&logo=fivetran&logoColor=white" width="80" height="48" alt="Fivetran" />
+      <img src="https://cdn.prod.website-files.com/6130fa1501794ed4d11867ba/63d9599008ad50523f8ce26a_logo.svg" width="80" alt="Fivetran" />
       <br>Fivetran
     </td>
     <td align="center" width="96">
-        <img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apache-airflow&logoColor=white" width="80" height="48" alt="Airflow" />
+      <img src="https://cdn.simpleicons.org/apacheairflow/017CEE" width="40" height="40" alt="Airflow" />
       <br>Airflow
     </td>
   </tr>
@@ -97,29 +101,37 @@
       <br>PyTorch
     </td>
     <td align="center" width="96">
-        <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" width="80" height="48" alt="Pandas" />
+        <img src="https://cdn.simpleicons.org/pandas/150458" width="40" height="40" alt="Pandas" />
       <br>Pandas
     </td>
     <td align="center" width="96">
-        <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" width="80" height="48" alt="LangChain" />
+        <img src="https://cdn.simpleicons.org/langchain/1C3C3C" width="40" height="40" alt="LangChain" />
       <br>LangChain
     </td>
     <td align="center" width="96">
-        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" width="80" height="48" alt="Streamlit" />
+        <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="40" height="40" alt="Streamlit" />
       <br>Streamlit
+    </td>
+    <td align="center" width="96">
+        <img src="https://www.google.com/s2/favicons?domain=grok.com&sz=128" width="40" height="40" alt="Grok" />
+      <br>Grok
     </td>
   </tr>
   <tr>
     <td align="center" width="96">
-        <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" width="80" height="48" alt="OpenAI API" />
+        <img src="https://github.com/YuheshPandian/ICONIC/blob/main/icons/dark/chatgpt.svg" width="80" height="48" alt="OpenAI API" />
       <br>OpenAI API
     </td>
     <td align="center" width="96">
-        <img src="https://img.shields.io/badge/Claude-7C3AED?style=for-the-badge&logoColor=white" width="80" height="48" alt="Anthropic Claude" />
+        <img src="https://github.com/YuheshPandian/ICONIC/blob/main/icons/dark/claude.svg" width="80" height="48" alt="Anthropic Claude" />
       <br>Anthropic Claude
     </td>
     <td align="center" width="96">
-        <img src="https://img.shields.io/badge/IBM%20Watson-054ADA?style=for-the-badge&logo=ibm&logoColor=white" width="80" height="48" alt="IBM Watson" />
+        <img src="https://github.com/YuheshPandian/ICONIC/blob/main/icons/dark/perplexity.svg" width="80" height="48" alt="Perplexity" />
+      <br>Perplexity
+    </td>
+    <td align="center" width="96">
+        <img src="https://raw.githubusercontent.com/carbon-design-system/carbon/main/packages/icons/src/svg/32/ibm-watson--machine-learning.svg" width="40" height="40" alt="IBM Watson" />
       <br>IBM Watson
     </td>
     <td align="center" width="96">
@@ -135,11 +147,11 @@
 <table align="center">
   <tr>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="AWS" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=aws" alt="AWS" width="65" height="65" />
       <br>AWS
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=docker" alt="Docker" width="65" height="65" />
       <br>Docker
     </td>
     <td align="center" width="96">
@@ -151,7 +163,7 @@
       <br>Git
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="65" height="65" />
+        <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="65" height="65" />
       <br>GitHub
     </td>
   </tr>
@@ -167,6 +179,10 @@
       <br>VS Code
     </td>
     <td align="center" width="96">
+        <img src="https://github.com/YuheshPandian/ICONIC/blob/main/icons/dark/cursor.svg" width="80" height="48" alt="Cursor" />
+      <br>Cursor
+    </td>
+    <td align="center" width="96">
         <img src="https://skillicons.dev/icons?i=postman" width="48" height="48" alt="Postman" />
       <br>Postman
     </td>
@@ -175,14 +191,8 @@
       <br>Notion
     </td>
     <td align="center" width="96">
-        <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" width="80" height="48" alt="Jira" />
+        <img src="https://github.com/YuheshPandian/ICONIC/blob/main/icons/dark/jira.svg" width="80" height="48" alt="Jira" />
       <br>Jira
-    </td>
-    </td>
-    <td align="center" width="96">
-       <img src="https://img.shields.io/badge/Google%20Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" width="80" height="48" alt="Google Antigravity" />
-     <br>Google Antigravity
-    </td>
   </tr>
 </table>
 </div>
